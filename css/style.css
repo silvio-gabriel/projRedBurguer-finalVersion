@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.head-section {
+    background-color: #B11226;
+    height: 10dvh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.text-logo {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.imgLogo {
+    border-radius: 10px;
+    width: 70px;
+    height: 70px;
+}
+
+nav h1 {
+    color: white;
+}
+
+.btn-primary {
+    background-color: white;
+    color: #B11226;
+    font-weight: bold;
+}
+
+.textDescription {
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.top-section {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+
+}
+
+.top-section hr {
+    border: 2px solid white;
+    opacity: 80%;
+}
+
+body {
+    background-color: #1B1B1B;
+}
+
+.corpo {
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card {
+    margin-top: 20px;
+    height: 325px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #111111;
+    gap: 20px;
+    border-radius: 10px;
+}
+
+.text-card {
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.card h3 {
+    width: 50%;
+    font-size: 1.5rem;
+}
+
+
+.hero-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+
+
+.imgCard {
+    margin-top: 15px;
+    align-items: center;
+    border-radius: 10px;
+    width: 200px;
+    height: 150px;
+}
+
+.preco {
+    color: red;
+}
+
+.offcanvas {
+    background-color: #111111;
+    color: white;
+}
+
+.offcanvas-header {
+    font-weight: bold;
+    background-color: #B11226;
+}
+
+
+.offcanvas-body ul {
+    list-style: none;
+    padding: 0;
+}
+
+.offcanvas-body li {
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+
+
+
+.modal-custom {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-close {
+    background-color: white;
+}
+
+.modal-conteudo {
+    background: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.btn-danger {
+    width: 200px;
+    height: 30px;
+    font-weight: bold;
+    background-color: #d81933;
+    color: white;
+}
+
+.btn-fim-cont {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.btn-fim {
+    width: 250px;
+    height: 35px;
+    border-radius: 10px;
+    background-color: #556B02;
+    color: white;
+    font-weight: bold;
+
+}
+
+
+
+
+.btn-add {
+    width: 150px;
+    height: 35px;
+    border-radius: 10px;
+    background-color: #B11226;
+    color: white;
+    font-weight: bold;
+}
